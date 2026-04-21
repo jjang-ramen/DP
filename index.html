@@ -1,104 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Memory as Atmosphere</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To What Has Already Passed</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- HERO -->
-  <section class="hero">
-    <p class="tag">memory / care / presence</p>
-    <h1>
-      Memory is not a fixed archive.
-    </h1>
-    <p class="intro">
-      It fades, fragments, and reassembles itself over time.
-      What remains is not the event itself, but the feeling of remembering.
-    </p>
-  </section>
-
-  <!-- DRIFT TEXT -->
-  <section class="drift">
-    <p>someone stayed</p>
-    <p>the seam does not hide repair</p>
-    <p>presence is temporal</p>
-  </section>
-
-  <!-- STATEMENT -->
-  <section class="statement">
-    <div class="box">
-      <h2>Memory as Atmosphere</h2>
-      <p>
-        Memory does not return as a complete image. It appears in fragments,
-        in delays, in textures, in things half-known.
-        This is not an archive. It is a condition.
-      </p>
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <p class="loader-tag">opening a memory</p>
+      <h1 class="loader-title">To what has already passed</h1>
+      <div class="loader-line">
+        <span class="loader-progress"></span>
+      </div>
     </div>
-  </section>
+  </div>
 
-  <!-- FRAGMENTS -->
-  <section class="fragments">
+  <div class="grain"></div>
+  <div class="vignette"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
 
-    <div class="fragment">
-      <span>fragment 01</span>
-      <h3>How can design feel like someone staying?</h3>
-    </div>
+  <main class="site-shell">
+    <section class="hero">
+      <p class="small-label">a letter, a memory, a return</p>
 
-    <div class="fragment">
-      <span>fragment 02</span>
-      <h3>Can care be designed as a system rather than a symbol?</h3>
-    </div>
+      <div class="hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">
+            Some things do not leave. <br>
+            They change shape.
+          </h1>
+        </div>
 
-    <div class="fragment">
-      <span>fragment 03</span>
-      <h3>What would a website look like if it were built for comfort?</h3>
-    </div>
+        <div class="hero-right">
+          <p class="hero-intro">
+            This is a website for what lingers: words never sent, places remembered by feeling, and memories that return in fragments rather than facts.
+          </p>
+          <p class="hero-note">
+            It is not an archive. It is a soft place for messages to the past.
+          </p>
+        </div>
+      </div>
 
-    <div class="fragment">
-      <span>fragment 04</span>
-      <h3>Presence is not visual. It is temporal.</h3>
-    </div>
+      <div class="hero-footer">
+        <p>scroll slowly</p>
+      </div>
+    </section>
 
-  </section>
+    <section class="drift-field" id="driftField">
+      <p class="drift drift-a" data-speed="0.8">i still remember the light</p>
+      <p class="drift drift-b" data-speed="1.2">some names stay longer than others</p>
+      <p class="drift drift-c" data-speed="0.6">you are gone but not absent</p>
+      <p class="drift drift-d" data-speed="1">i became someone else and kept going</p>
+      <p class="drift drift-e" data-speed="0.7">what remains is the atmosphere</p>
 
-  <!-- LETTERS -->
-  <section class="letters">
+      <article class="memory-card large reveal">
+        <p class="small-label">to the past</p>
+        <h2>A message that arrives late</h2>
+        <p>
+          I have been thinking about how memory returns. Not as a full image, not as something complete, but as temperature, texture, distance, and the strange ache of recognition.
+        </p>
+        <p>
+          Maybe remembering is not about retrieving the past exactly. Maybe it is about learning how to sit beside what can no longer be touched.
+        </p>
+      </article>
+    </section>
 
-    <div class="letter">
-      <p class="type">to a person</p>
-      <p class="text">a letter that arrives too late</p>
-    </div>
+    <section class="poem-section reveal">
+      <div class="section-heading">
+        <p class="small-label">fragmented writing</p>
+        <h2>Letter to what can no longer answer</h2>
+      </div>
 
-    <div class="letter">
-      <p class="type">to a place</p>
-      <p class="text">remembered through light and distance</p>
-    </div>
+      <div class="poem-layout">
+        <div class="poem-block">
+          <p>I write to you knowing the sentence will arrive changed.</p>
+          <p>I write to the room, the road, the version of myself that did not yet know.</p>
+          <p>I write because some things do not disappear. They settle into the body and wait.</p>
+        </div>
 
-    <div class="letter">
-      <p class="type">to the past self</p>
-      <p class="text">written knowing it will change</p>
-    </div>
+        <div class="poem-block muted">
+          <p>Not all distance is measured in miles.</p>
+          <p>Sometimes it is measured in years, in silence, in the shape of a voice no longer heard.</p>
+          <p>Sometimes memory is only the outline left behind.</p>
+        </div>
+      </div>
+    </section>
 
-  </section>
+    <section class="prompt-section reveal">
+      <div class="section-heading">
+        <p class="small-label">writing prompts</p>
+        <h2>Who are you writing to?</h2>
+      </div>
 
-  <!-- MANIFESTO -->
-  <section class="manifesto">
-    <p>it is structural</p>
-    <p>it is the margin that keeps content from collapsing</p>
-    <p>it is the delay that prevents abruptness</p>
-    <p>it is the seam that does not hide repair</p>
-    <p>family is not sentimental, it is infrastructure</p>
-    <p>presence is not visual, it is temporal</p>
-    <p>design that cares does not shout</p>
-    <p>it supports</p>
-  </section>
+      <div class="prompt-grid">
+        <article class="prompt-card">
+          <span class="index">01</span>
+          <h3>To a person you can no longer meet</h3>
+        </article>
 
-  <footer>
-    <p>draft 02 — memory as atmosphere</p>
-  </footer>
+        <article class="prompt-card">
+          <span class="index">02</span>
+          <h3>To a place that no longer feels the same</h3>
+        </article>
 
+        <article class="prompt-card">
+          <span class="index">03</span>
+          <h3>To your past self</h3>
+        </article>
+
+        <article class="prompt-card">
+          <span class="index">04</span>
+          <h3>To a memory you are afraid to lose</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="write-section reveal">
+      <div class="section-heading">
+        <p class="small-label">leave a note</p>
+        <h2>Write something to someone, somewhere, or sometime</h2>
+      </div>
+
+      <div class="write-grid">
+        <div class="write-left">
+          <form id="memoryForm" class="memory-form">
+            <label for="memoryType">this note is for</label>
+            <select id="memoryType" name="memoryType">
+              <option value="a person">a person</option>
+              <option value="a place">a place</option>
+              <option value="my past self">my past self</option>
+              <option value="a memory">a memory</option>
+              <option value="a time">a time</option>
+            </select>
+
+            <label for="memoryTitle">title or name</label>
+            <input
+              type="text"
+              id="memoryTitle"
+              name="memoryTitle"
+              placeholder="for example: summer 2012, grandmother, my old room"
+              maxlength="60"
+            />
+
+            <label for="memoryMessage">your message</label>
+            <textarea
+              id="memoryMessage"
+              name="memoryMessage"
+              rows="8"
+              placeholder="write something that still lingers..."
+              maxlength="500"
+            ></textarea>
+
+            <button type="submit">leave it here</button>
+          </form>
+        </div>
+
+        <div class="write-right">
+          <p class="side-note">
+            These notes are not meant to resolve anything. They are simply a way of placing something down gently.
+          </p>
+          <p class="side-note">
+            You can write to someone you miss, a place that changed, a version of yourself, or a time you still carry.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wall-section reveal">
+      <div class="section-heading">
+        <p class="small-label">memory wall</p>
+        <h2>What others left behind</h2>
+      </div>
+
+      <div id="memoryWall" class="memory-wall">
+        <!-- notes will appear here -->
+      </div>
+    </section>
+
+    <section class="manifesto-section">
+      <div class="manifesto-sticky">
+        <p class="small-label">short manifesto</p>
+      </div>
+
+      <div class="manifesto-lines">
+        <p class="manifesto-line reveal">Memory does not return whole.</p>
+        <p class="manifesto-line reveal">It comes back as fragments, temperature, and atmosphere.</p>
+        <p class="manifesto-line reveal">Some things fade. Some things deepen.</p>
+        <p class="manifesto-line reveal">Love leaves traces even when language does not.</p>
+        <p class="manifesto-line reveal">A message to the past is still a form of presence.</p>
+        <p class="manifesto-line reveal">Design can hold what cannot be kept.</p>
+        <p class="manifesto-line reveal">Not forever. Just gently.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>to what has already passed</p>
+      <p>degree project web study</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
